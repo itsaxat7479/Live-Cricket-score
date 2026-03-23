@@ -4,11 +4,22 @@ A real-time Cricket Live Scoring Web Application built with PHP, MySQL, and AJAX
 
 Ek simple aur fast web application jo cricket matches ki live scoring dikhane ke kaam aata hai. Isme scoring update karte hi viewers ko bina page refresh kiye score dikh jata hai.
 
+---
+
+### 🌐 [Live Demo Website Link](http://gullicricket.gt.tc/)
+*(Public scorecard dekhne ke liye is link par click karein)*
+
+---
+
 ## 🚀 Features
 * **Live Updates:** AJAX ka use karke har 3 second mein score auto-refresh hota hai.
-* **Secure Admin Panel:** HTTP Basic Authentication ke saath taaki sirf authorized user hi score badal sake.
+* **Secure Admin Panel:** HTTP Basic Authentication के साथ ताकि सिर्फ ऑथराइज्ड यूजर ही स्कोर बदल सके.
 * **Mobile Friendly:** Bootstrap 5 ka use kiya gaya hai jo har device par sahi dikhta hai.
 * **Automated Logic:** Strike rotation, over completion aur wide/noball calculation handle karta hai.
+
+## 📸 Admin Panel Screenshot
+![Admin Panel Dashboard](Screenshot_23-3-2026_102431_gullicricket.gt.tc.jpeg)
+*Developed by Akshat Raj*
 
 ## 🛠️ Tech Stack
 * **Frontend:** HTML5, CSS3, JavaScript (AJAX), Bootstrap 5
