@@ -6,14 +6,14 @@ Ek simple aur fast web application jo cricket matches ki live scoring dikhane ke
 
 ---
 
-### 🌐 [Live Demo Website Link](http://gullicricket.gt.tc/)
+### 🌐 [Live Demo Website Link click me]click here(http://gullicricket.gt.tc/)
 *(Public scorecard dekhne ke liye is link par click karein)*
 
 ---
 
 ## 🚀 Features
 * **Live Updates:** AJAX ka use karke har 3 second mein score auto-refresh hota hai.
-* **Secure Admin Panel:** HTTP Basic Authentication के साथ ताकि सिर्फ ऑथराइज्ड यूजर ही स्कोर बदल सके.
+* **Secure Admin Panel:** Login-protected control panel jahan se names, overs, aur scoring manage ki ja sakti hai.
 * **Mobile Friendly:** Bootstrap 5 ka use kiya gaya hai jo har device par sahi dikhta hai.
 * **Automated Logic:** Strike rotation, over completion aur wide/noball calculation handle karta hai.
 
