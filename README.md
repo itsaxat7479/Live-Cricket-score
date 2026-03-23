@@ -6,7 +6,7 @@ Ek simple aur fast web application jo cricket matches ki live scoring dikhane ke
 
 ---
 
-### 🌐 [Live Demo Website Link click me]click here(http://gullicricket.gt.tc/)
+### 🌐 [Live Demo Website Link click me](http://gullicricket.gt.tc/)
 *(Public scorecard dekhne ke liye is link par click karein)*
 
 ---
